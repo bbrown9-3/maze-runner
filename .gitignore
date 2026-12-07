@@ -1,0 +1,9 @@
+maze_runner
+maze_runner.exe
+*.o
+*.txt
+!CMakeLists.txt
+out/
+build/
+.vs/
+CMakeSettings.json
