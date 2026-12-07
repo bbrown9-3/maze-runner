@@ -23,5 +23,4 @@ On Windows, run `maze_runner.exe` instead. The animation uses ANSI escape codes,
 
 ## Presentation video
 
-<!-- Replace with your link -->
-Video walkthrough: *[add your Google Drive / YouTube link here]*
+Video walkthrough: https://youtu.be/fyK6xvcYj5Y
